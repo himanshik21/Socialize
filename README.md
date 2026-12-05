@@ -1,4 +1,4 @@
-## Socialize (Himanshi Khandelwal)
+## Socialize (Gen Z Social Platform)
 
 *Socialize is a modern, minimal, mobile-first social media platform where people share photos, text posts and polls, post 24-hour stories, follow friends, comment, like, save and get notified. The backend (Node.js / Express) handles authentication, validation, uploads, feeds and notifications on MongoDB. The frontend (Next.js 14) delivers a polished desktop and mobile UI with optimistic updates, dark mode and email or Google sign-in. Every piece of content, limit and legal page is served from the backend and database, so nothing user-facing is hardcoded.*
 
