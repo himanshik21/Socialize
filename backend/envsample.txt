@@ -1,0 +1,23 @@
+# Server
+PORT=5001
+# Comma-separated list of allowed frontend origins (use * to allow any)
+CORS_ORIGIN=http://localhost:3000
+
+# Database (do NOT include a database name; set DB_NAME instead)
+MONGO_URI=mongodb://127.0.0.1:27017
+DB_NAME=socialize
+
+# Auth
+JWT_SECRET=replace-with-long-random-string
+# Same Google OAuth client id the frontend uses (used to verify Google ID tokens)
+GOOGLE_CLIENT_ID=
+
+# Cloudinary (image uploads)
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+
+# Branding served to the UI via GET /api/config (optional)
+APP_NAME=Socialize
+APP_TAGLINE=Share real moments.
+APP_AUTHOR=Himanshi Khandelwal
