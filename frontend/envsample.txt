@@ -1,0 +1,9 @@
+NEXT_PUBLIC_BACKEND_API=http://localhost:5001
+
+NEXTAUTH_URL=http://localhost:3000
+NEXTAUTH_SECRET=replace-with-long-random-string
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+
+# Brand name used for static page titles (optional; tagline/author come from the backend)
+NEXT_PUBLIC_APP_NAME=Socialize
