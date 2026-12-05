@@ -668,17 +668,6 @@ The seed refuses to run twice, and `--reset` only deletes accounts ending in `@e
 
 For production set `CORS_ORIGIN` to your real frontend URL, use strong secrets and add your deployed callback URL to the Google OAuth client.
 
-## Project Limitations & Assumptions:
-
-- Email and Google sign-in only; no other OAuth providers and no password reset email yet.
-- Notifications refresh through polling and focus refetch, not WebSockets.
-- No direct messaging, reels or communities yet.
-- Search is regex-based on usernames, names and post text, which suits small to medium data sizes.
-- Images are stored as-is on Cloudinary with a 5MB upload limit and no moderation.
-- JWTs last 30 days and are stored in `localStorage`; there is no refresh token or server-side session revocation.
-- There are no automated tests yet; behaviour was verified manually and with browser screenshots.
-- Assumes Cloudinary, MongoDB and Google credentials are configured correctly.
-
 **Socialize,**
 *Share real moments.*
 
