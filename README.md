@@ -17,7 +17,7 @@ Run the seed script (see [Demo Data](#demo-data)) to get 15 realistic accounts. 
 
 Or register your own account, or continue with Google.
 
-## Features Implemented
+## Features
 - Email and password authentication, plus Google sign-in (the Google ID token is verified server-side).
 - Posts with text, photos and polls (2 to 4 options, timed, one vote per person), edit and delete.
 - 24-hour stories with auto-expiry (MongoDB TTL index) and a full-screen story viewer.
@@ -30,20 +30,6 @@ Or register your own account, or continue with Google.
 - Optimistic UI with TanStack Query, infinite scroll, skeleton loaders, confirm dialogs and branded toasts.
 - Production hardening: Helmet, rate limiting, input validation, centralized error handling and a stable error format.
 - Backend-driven config: limits, branding and legal pages come from the API and database, not the UI code.
-
-## How I Approached the Problem
-I started with the experience: study how the best social apps lay out a feed, stories, composer and notifications, then design a calmer, cleaner version of those patterns. The frontend is organized around one reusable UI kit (buttons, inputs, modals, menus, tabs, empty and error states), a service layer that wraps every API call in a React Query hook, and thin pages that only compose them.
-
-On the backend I separated concerns into config, middleware, models, controllers, routes and services. Validation lives at the route boundary, business logic in controllers, and shared rules (every length and count limit) in one constants object that both the API and the UI use. Responses and errors follow a single shape so the frontend can handle failures in one place.
-
-I paid special attention to the details users feel: no duplicate navigation, discard-changes prompts, relationship-aware follow buttons, sensible empty states and mobile layouts that are designed, not just shrunk.
-
-## Trade-offs I Made
-- I chose JWT in `localStorage` with an `Authorization` header for simplicity across web and future mobile clients. HttpOnly cookies would be stronger against XSS but need more CSRF handling.
-- Notifications are fetched and refreshed through React Query rather than WebSockets. It is simple and reliable, but not instant push.
-- Stories and posts store media URLs from Cloudinary; there is no image moderation or resizing pipeline yet.
-- Search uses regular expressions on indexed fields. That is fine at this scale, but a dedicated search index would be better for millions of users.
-- I favoured a clean, consistent product over exhaustive edge-case coverage, so there are no automated tests yet.
 
 # App Architecture
 
