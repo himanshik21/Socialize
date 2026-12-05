@@ -1,6 +1,6 @@
 ## Socialize (Gen Z Social Platform)
 
-*Socialize is a modern, minimal, mobile-first social media platform where people share photos, text posts and polls, post 24-hour stories, follow friends, comment, like, save and get notified. The backend (Node.js / Express) handles authentication, validation, uploads, feeds and notifications on MongoDB. The frontend (Next.js 14) delivers a polished desktop and mobile UI with optimistic updates, dark mode and email or Google sign-in. Every piece of content, limit and legal page is served from the backend and database, so nothing user-facing is hardcoded.*
+*Socialize is a Gen Z social media platform where people share photos, text posts and polls, post 24-hour stories, follow friends, comment, like, save and get notified. The backend (Node.js / Express) handles authentication, validation, uploads, feeds and notifications on MongoDB. The frontend (Next.js 14) delivers a polished desktop and mobile UI with optimistic updates, dark mode and email or Google sign-in. Every piece of content, limit and legal page is served from the backend and database, so nothing user-facing is hardcoded.*
 
 ## Full App Flow Inshort
 A user signs up with email or Google, the backend verifies them and returns a JWT, the frontend stores it and attaches it to every request, posts and stories are saved to MongoDB (images go to Cloudinary), friends see them in their feed, and likes, comments and requests create notifications that show up in the app.
