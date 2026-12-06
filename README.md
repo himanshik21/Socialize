@@ -8,6 +8,8 @@
 ## Full App Flow Inshort
 A user signs up with email or Google, the backend verifies them and returns a JWT, the frontend stores it and attaches it to every request, posts and stories are saved to MongoDB (images go to Cloudinary), friends see them in their feed, and likes, comments and requests create notifications that show up in the app.
 
+## Live @ [https://www.socialize-with-himanshi.vercel.app](https://www.socialize-with-himanshi.vercel.app)
+
 ## Demo Credentials
 
 Run the seed script (see [Demo Data](#demo-data)) to get 15 realistic accounts. Every demo account shares one password:
